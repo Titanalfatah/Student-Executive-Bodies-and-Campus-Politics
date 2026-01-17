@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1e3a8a;
+  --color-secondary: #0f172a;
+
+  --font-serif: 'Playfair Display', 'Merriweather', 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+
+  --animate-fade-in: fadeIn 1s ease-out;
+
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+
+    100% {
+      opacity: 1;
+    }
+  }
+}
+
+/* Base resets & Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+/* --- Swiper Custom Styles (Full Screen Dark Theme) --- */
+
+/* Reset padding for full screen slider */
+.swiper {
+  padding-bottom: 0 !important;
+}
+
+/* Pagination: Thin Progress Bar at Bottom */
+.swiper-pagination-progressbar {
+  background: rgba(255, 255, 255, 0.1) !important;
+  height: 4px !important;
+  top: auto !important;
+  bottom: 0 !important;
+  width: 100% !important;
+}
+
+.swiper-pagination-progressbar-fill {
+  background: #3b82f6 !important;
+  /* blue-500 */
+}
+
+/* Hide default bullets if accidentally active */
+.swiper-pagination-bullet {
+  display: none !important;
+}
+
+/* Navigation Buttons: Minimalist & White */
+.swiper-button-next,
+.swiper-button-prev {
+  color: rgba(255, 255, 255, 0.3) !important;
+  background: transparent !important;
+  width: 4rem !important;
+  /* Larger hit area */
+  height: 100% !important;
+  /* Full height click area option, or just large buttons */
+  top: 0 !important;
+  margin-top: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Position them carefully */
+.swiper-button-prev {
+  left: 0 !important;
+  justify-content: flex-start;
+  padding-left: 2rem;
+}
+
+.swiper-button-next {
+  right: 0 !important;
+  justify-content: flex-end;
+  padding-right: 2rem;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.2)) !important;
+  color: #fff !important;
+  transform: none !important;
+  /* Disable scale */
+}
+
+.swiper-button-prev:hover {
+  background: linear-gradient(to left, transparent, rgba(0, 0, 0, 0.2)) !important;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 2rem !important;
+  font-weight: thin;
+}
+
+/* Scrollbar (Global) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
