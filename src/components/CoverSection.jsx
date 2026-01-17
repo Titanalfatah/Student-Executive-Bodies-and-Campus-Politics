@@ -18,12 +18,18 @@ const CoverSection = () => {
         <section className="relative min-h-screen w-full flex items-center bg-[#0B1120] text-white overflow-hidden">
 
             {/* Image Background (Right Side) */}
-            <div className="absolute top-0 right-0 w-1/2 h-full hidden md:block">
-                <div className="absolute inset-0 bg-gradient-to-l from-[#0B1120]/80 via-[#0B1120]/50 to-[#0B1120] z-20"></div>
+            {/* Image Background (Right Side on Desktop, Full on Mobile) */}
+            <div className="absolute top-0 right-0 w-full md:w-1/2 h-full block">
+                {/* Mobile Gradient (Bottom-up + Heavy overlay) / Desktop Gradient (Left-to-Right fade) */}
+                <div className="absolute inset-0 bg-gradient-to-r from-[#0B1120] via-[#0B1120]/80 to-transparent md:bg-gradient-to-l md:from-[#0B1120]/80 md:via-[#0B1120]/50 md:to-[#0B1120] z-20"></div>
+
+                {/* Additional Mobile Overlay for text readability */}
+                <div className="absolute inset-0 bg-[#0B1120]/60 md:hidden z-20"></div>
+
                 <img
                     src="/foto.jpeg"
                     alt="Cover Background"
-                    className="w-full h-full object-cover object-top z-10 opacity-70"
+                    className="w-full h-full object-cover object-top z-10 opacity-60 md:opacity-70"
                 />
 
                 {/* Decorative Grid Overlay */}

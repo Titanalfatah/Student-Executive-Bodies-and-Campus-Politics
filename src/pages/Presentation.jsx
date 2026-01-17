@@ -34,11 +34,11 @@ const Presentation = () => {
         <div className="h-screen w-full overflow-hidden bg-[#0B1120]">
             {/* Navigation Bar (Floating) */}
             <nav className="fixed top-0 left-0 w-full p-6 z-50 flex items-center justify-between pointer-events-none">
-                <Link to="/" className="pointer-events-auto flex items-center gap-3 text-white/50 hover:text-white transition-colors bg-black/20 hover:bg-black/40 backdrop-blur-md px-4 py-2 rounded-full border border-white/5">
+                <Link to="/" className="pointer-events-auto hidden md:flex items-center gap-3 text-white/50 hover:text-white transition-colors bg-black/20 hover:bg-black/40 backdrop-blur-md px-4 py-2 rounded-full border border-white/5">
                     <FaArrowLeft />
                     <span className="text-xs font-bold uppercase tracking-widest">{t.back}</span>
                 </Link>
-                <div className="text-white/30 text-xs font-bold uppercase tracking-[0.2em]">
+                <div className="text-white/30 text-xs font-bold uppercase tracking-[0.2em] hidden md:block">
                     {currentData.title[language]}
                 </div>
             </nav>
